@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+.DS_Store
+*.local
+.env
+.claude/
+# written by scripts/seo-split.mjs before every dev and build
+src/data/seo/pages/
+src/data/seo/index.json
