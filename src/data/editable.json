@@ -61,5 +61,559 @@
       "logo": "/img/clients/og-bakes.webp",
       "tone": "light"
     }
+  ],
+  "works": [
+    {
+      "title": "Taif International",
+      "url": "https://taifinternational.co",
+      "field": "Handicrafts · Export",
+      "year": "2026",
+      "status": "Live",
+      "line": "Brass, copper and wood, shipped to 42 countries.",
+      "description": "Website for a Moradabad handicraft manufacturer exporting brass, copper and wood to 42 countries.",
+      "image": "/img/work/work-taif.webp",
+      "slug": "taif",
+      "short": "Taif",
+      "plan": "/img/plan/work-taif.webp",
+      "tags": [
+        "Web design",
+        "Development",
+        "Export catalogue"
+      ],
+      "w": 1600,
+      "h": 773
+    },
+    {
+      "title": "Erfolg Living",
+      "url": "https://erfolgliving.com",
+      "field": "Interiors · Living",
+      "year": "2026",
+      "status": "Live",
+      "line": "Copper baths and lighting, made by hand.",
+      "description": "Website for a maker of handmade luxury metalwork: copper bathtubs, sinks, lighting and furniture.",
+      "image": "/img/work/work-erfolg-living.webp",
+      "slug": "erfolg-living",
+      "short": "Erfolg",
+      "plan": "/img/plan/work-erfolg-living.webp",
+      "tags": [
+        "Web design",
+        "Development",
+        "Live site"
+      ],
+      "w": 1600,
+      "h": 769
+    },
+    {
+      "title": "Aurelio",
+      "url": "https://aurelio.in",
+      "field": "Furniture · Lighting",
+      "year": "2026",
+      "status": "Live",
+      "line": "Furniture and light, in metal and wood.",
+      "description": "Website for Aurelio, the metal and wood atelier of AF International: handcrafted furniture, lighting and decor.",
+      "image": "/img/work/work-aurelio.webp",
+      "slug": "aurelio",
+      "short": "Aurelio",
+      "plan": "/img/plan/work-aurelio.webp",
+      "tags": [
+        "Web design",
+        "Development",
+        "Live site"
+      ],
+      "w": 1600,
+      "h": 780
+    },
+    {
+      "title": "Casa&Crop",
+      "url": "https://casaandcrop.com",
+      "field": "Homeware · Export",
+      "year": "2026",
+      "status": "Live",
+      "line": "Home metalware for 34 countries.",
+      "description": "Website for a home-metalware manufacturer exporting from Moradabad to 34 countries.",
+      "image": "/img/work/work-casa-and-crop.webp",
+      "slug": "casa-and-crop",
+      "short": "Casa&Crop",
+      "plan": "/img/plan/work-casa-and-crop.webp",
+      "tags": [
+        "Web design",
+        "Development",
+        "Live site"
+      ],
+      "w": 1600,
+      "h": 775
+    },
+    {
+      "title": "Alsina International",
+      "url": "https://www.alsinainternational.com",
+      "field": "Atelier · Metalware",
+      "year": "2026",
+      "status": "Live",
+      "line": "Brass, bronze and silver, raised by hand.",
+      "description": "Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver.",
+      "image": "/img/work/work-velora.webp",
+      "slug": "velora",
+      "short": "Alsina",
+      "plan": "/img/plan/work-velora.webp",
+      "tags": [
+        "Web design",
+        "Development",
+        "Live site"
+      ],
+      "w": 1600,
+      "h": 770
+    },
+    {
+      "title": "IBM Consultancy",
+      "url": "https://www.ibmconsultancy.com",
+      "field": "Immigration · Visas",
+      "year": "2026",
+      "status": "Live",
+      "line": "Passports and visas, handled with precision.",
+      "description": "Website for a New Delhi immigration and visa consultancy: passports, visas, study and work abroad.",
+      "image": "/img/work/ibm-consultancy-v2.webp",
+      "slug": "ibm-consultancy",
+      "short": "IBM",
+      "plan": "/img/plan/ibm-consultancy-v2.webp",
+      "tags": [
+        "Web design",
+        "Development",
+        "Live site"
+      ],
+      "w": 1093,
+      "h": 569
+    }
+  ],
+  "building": [
+    {
+      "title": "OG Bakes",
+      "url": "https://og-bakes.vercel.app/",
+      "field": "Bakery",
+      "image": "/img/up/building-og-bakes-mxbfkymk.webp",
+      "w": 1600,
+      "h": 807
+    },
+    {
+      "title": "HBS Fintech",
+      "url": "https://og-bakes.vercel.app/",
+      "field": "Finance",
+      "image": "/img/up/building-hbs-fintech-mxbflkba.webp",
+      "w": 1600,
+      "h": 837
+    },
+    {
+      "title": "SVG Express",
+      "url": "https://svg-express-demo.vercel.app/",
+      "field": "Online platform",
+      "description": "Online platform for SVG Express.",
+      "image": "/img/work/svg-express-v2.webp",
+      "slug": "svg-express",
+      "plan": "/img/plan/svg-express-v2.webp",
+      "sheet": "A-102",
+      "w": 1199,
+      "h": 573
+    },
+    {
+      "title": "Filigrana",
+      "url": "https://filigrana-seven.vercel.app/",
+      "field": "Ethnic wear",
+      "description": "Website for an ethnic wear brand.",
+      "image": "/img/work/filigrana-v2.webp",
+      "slug": "filigrana",
+      "plan": "/img/plan/filigrana-v2.webp",
+      "sheet": "A-101",
+      "w": 1600,
+      "h": 808
+    },
+    {
+      "title": "Chaudhary sons",
+      "url": "https://chaudharysons.vercel.app/",
+      "field": "Handicraft manufacturers",
+      "image": "/img/up/building-chaudhary-sons-mxbfp313.webp",
+      "w": 1600,
+      "h": 859
+    }
+  ],
+  "products": [
+    {
+      "title": "Inventory management software",
+      "field": "Web application",
+      "year": "2026",
+      "status": "Live",
+      "description": "One place for the whole product library, with shareable catalogues, quotations and pro forma invoices in a few clicks.",
+      "does": [
+        "The whole library in one place, by category, with prices and images.",
+        "Catalogues, quotations and pro formas in a few clicks.",
+        "Every change logged: who did what, and when."
+      ],
+      "tags": [
+        "Inventory",
+        "Catalogues",
+        "Quotations",
+        "Pro formas"
+      ],
+      "image": "/img/work/inventory-software.webp",
+      "slug": "inventory-software",
+      "short": "Inventory",
+      "plan": "/img/plan/inventory-software.webp",
+      "steps": [
+        {
+          "title": "Build the library",
+          "text": "Codes, categories, prices and photos, found instantly."
+        },
+        {
+          "title": "Make a catalogue",
+          "text": "Share a set of products, and see how often it is opened."
+        },
+        {
+          "title": "Quote and invoice",
+          "text": "Quotations and pro formas straight from the library, ready to send."
+        },
+        {
+          "title": "Track the work",
+          "text": "Totals at a glance, and a log of everything that changed."
+        }
+      ],
+      "w": 1600,
+      "h": 783
+    },
+    {
+      "title": "Mailwright",
+      "field": "Web application",
+      "year": "2026",
+      "status": "Live",
+      "description": "Mail merge and bulk email: write once with personal fields, import your contacts, and every recipient gets their own version.",
+      "does": [
+        "One email to many, personalised with each name and company.",
+        "Saved templates and contact lists, so a send takes minutes.",
+        "Subject lines suggested, and the message rephrased in your tone."
+      ],
+      "tags": [
+        "Mail merge",
+        "Bulk email",
+        "Templates",
+        "Campaigns"
+      ],
+      "image": "/img/work/mailwright.webp",
+      "slug": "mailwright",
+      "short": "Mailwright",
+      "plan": "/img/plan/mailwright.webp",
+      "steps": [
+        {
+          "title": "Write",
+          "text": "A saved template or a blank page, with fields like [name] dropped in."
+        },
+        {
+          "title": "Add contacts",
+          "text": "Import a list; every field maps onto the placeholders."
+        },
+        {
+          "title": "Send",
+          "text": "All at once, or as a planned campaign."
+        }
+      ],
+      "w": 1600,
+      "h": 824
+    },
+    {
+      "title": "Quality inspection software",
+      "field": "Web application",
+      "year": "2026",
+      "status": "Live",
+      "slug": "inspection-software",
+      "short": "Inspection",
+      "image": "/img/work/oliver-inspection.webp",
+      "plan": "/img/plan/oliver-inspection.webp",
+      "w": 1600,
+      "h": 783,
+      "description": "Quality inspections and audits done on a phone: fill in the checks, attach photos, sign, and a finished report comes out as a PDF.",
+      "tags": [
+        "Inspections",
+        "Audits",
+        "Photo evidence",
+        "PDF reports"
+      ],
+      "does": [
+        "Inline, midline and final checks, with pass or fail and AQL levels.",
+        "Photos taken in the app, marked up to show the defect, and filed under each category.",
+        "A signed, branded PDF report in one tap, with every past inspection kept on file."
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "quote": "Completely transformed erfolg’s online presence, great working with you",
+      "name": "Danish Faiz",
+      "company": "Erfolg Living",
+      "location": "India",
+      "date": "Nov 2025"
+    },
+    {
+      "quote": "Excellent overall experience. very thoughtful, collaborative and impressive. Thank you so much Rushan",
+      "name": "Laiba Masood",
+      "company": "SIAAM Logistics",
+      "location": "Saudi Arabia",
+      "date": "Dec 2025"
+    },
+    {
+      "quote": "I got website for my sister concern firm Aurelio. Loved the ideas, great design, keep going",
+      "name": "MO. Saud",
+      "company": "AF International",
+      "location": "India",
+      "date": "Apr 2026"
+    },
+    {
+      "quote": "Amazing person amazing work, Loved it",
+      "name": "Kanishka",
+      "company": "Nublin",
+      "location": "Poland",
+      "date": "Apr 2026"
+    },
+    {
+      "quote": "quite creative, very impressive",
+      "name": "Sufiyan",
+      "company": "Casa&Crop",
+      "location": "India",
+      "date": "Jan 2026"
+    },
+    {
+      "quote": "Really happy with my website. Good work",
+      "name": "Rafay Zahid",
+      "company": "Barha",
+      "location": "India",
+      "date": "Feb 2026"
+    },
+    {
+      "quote": "Good work and amazing design",
+      "name": "Hammad",
+      "company": "Alsina International",
+      "location": "India",
+      "date": "Aug 2026"
+    },
+    {
+      "quote": "good tool really helps alot",
+      "name": "Kanchan",
+      "location": "Nepal",
+      "date": "Apr 2026"
+    },
+    {
+      "quote": "Good work",
+      "name": "MO. Ubaid",
+      "company": "Sr. Merchandiser · Oliver McInroy & Co",
+      "location": "India",
+      "date": "Mar 2026"
+    }
+  ],
+  "experiments": [
+    {
+      "title": "ShadowChat",
+      "kind": "Web",
+      "year": "2025",
+      "text": "Encrypted chat where messages self-destruct.",
+      "image": "/img/work/work-shadow-chat.webp",
+      "url": "https://shadow-chat-7ifp.onrender.com"
+    },
+    {
+      "title": "CodeSense AI",
+      "kind": "AI",
+      "year": "2025",
+      "text": "Paste code, get a plain-English breakdown.",
+      "image": "/img/work/work-codesense-ai.webp",
+      "url": "https://code-sense-ai-omega.vercel.app/"
+    },
+    {
+      "title": "Novellect",
+      "kind": "AI",
+      "year": "2025",
+      "text": "Literary curation for the modern mind.",
+      "image": "/img/work/work-novellect.webp",
+      "url": "https://novellect.vercel.app/"
+    },
+    {
+      "title": "Upside Sound",
+      "kind": "AI",
+      "year": "2025",
+      "text": "Turns your personality into a music profile.",
+      "image": "/img/work/work-upside-sound.webp",
+      "url": "https://upsidesound.vercel.app/"
+    },
+    {
+      "title": "Quorum",
+      "kind": "Product",
+      "year": "2025",
+      "text": "Four people answer privately about you.",
+      "image": "/img/work/work-quorum.webp",
+      "url": "https://quorum-tan.vercel.app/"
+    },
+    {
+      "title": "Superlatives",
+      "kind": "Product",
+      "year": "2025",
+      "text": "Anonymous nominations: who’s most likely to?",
+      "image": "/img/work/work-superlatives.webp",
+      "url": "https://superlatives-wheat.vercel.app/"
+    },
+    {
+      "title": "LinguaLens",
+      "kind": "AI",
+      "year": "2025",
+      "text": "Point your camera, get a live translation.",
+      "url": "https://lingua-lens-tan.vercel.app/"
+    },
+    {
+      "title": "Symphony",
+      "kind": "Web",
+      "year": "2025",
+      "text": "In-browser piano with a built-in synthesizer, played with the keyboard or mouse.",
+      "url": "https://symphony-coral.vercel.app"
+    },
+    {
+      "title": "AuraAI",
+      "kind": "AI",
+      "year": "2025",
+      "text": "An AI assistant invisible to screen recordings.",
+      "url": "https://rushanhaque.itch.io/auraai"
+    },
+    {
+      "title": "Cortex",
+      "kind": "Tool",
+      "year": "2025",
+      "text": "Screen capture with surrounding context.",
+      "url": "https://rushanhaque.itch.io/cortex"
+    },
+    {
+      "title": "GitHub Auto-Push",
+      "kind": "Tool",
+      "year": "2025",
+      "text": "Commit and push without the terminal.",
+      "url": "https://rushanhaque.itch.io/autorepopusher"
+    },
+    {
+      "title": "ShadowKill",
+      "kind": "Tool",
+      "year": "2025",
+      "text": "Knock twice on your desk and every browser closes and a spreadsheet opens.",
+      "url": "https://github.com/rushanhaque/killswitch/releases/tag/trial"
+    },
+    {
+      "title": "Sentry Mode",
+      "kind": "IoT",
+      "year": "2025",
+      "text": "A USB-key alarm for your PC: remove the Arduino to arm it, and any mouse movement sets off a siren and a phone alert.",
+      "url": "https://github.com/rushanhaque/sentry-mode"
+    },
+    {
+      "title": "DeadDrop",
+      "kind": "IoT",
+      "year": "2025",
+      "text": "A pocket file server with its own Wi-Fi: send files between devices with no internet.",
+      "url": "https://github.com/rushanhaque/NordeMCU_FileServer"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "GenAI Data Analytics Job Simulation",
+      "issuer": "Tata · Forage",
+      "kind": "Simulation",
+      "date": "Mar 2026",
+      "image": "/img/cert/credential-tata-job.webp"
+    },
+    {
+      "title": "Technology Job Simulation",
+      "issuer": "Deloitte Australia · Forage",
+      "kind": "Simulation",
+      "date": "Feb 2026",
+      "image": "/img/cert/credential-deloitte-tech.webp"
+    },
+    {
+      "title": "Software Engineering Job Simulation",
+      "issuer": "JPMorgan Chase · Forage",
+      "kind": "Simulation",
+      "date": "Feb 2026",
+      "image": "/img/cert/credential-jpmorgan-se.webp"
+    },
+    {
+      "title": "Claude Code in Action",
+      "issuer": "Anthropic",
+      "kind": "Training",
+      "date": "Mar 2026",
+      "image": "/img/cert/credential-claude-ai.webp"
+    },
+    {
+      "title": "Model Context Protocol",
+      "issuer": "Anthropic",
+      "kind": "Training",
+      "image": "/img/cert/credential-anthropic-mcp.webp"
+    },
+    {
+      "title": "Gemini Certified Student - University",
+      "issuer": "Google for Education",
+      "kind": "Training",
+      "date": "2026",
+      "image": "/img/cert/credential-google-gemini.webp"
+    },
+    {
+      "title": "Google Play Store Listing",
+      "issuer": "Google Play Academy",
+      "kind": "Training",
+      "date": "Feb 2026"
+    },
+    {
+      "title": "OCI 2025 Certified AI Foundations Associate",
+      "issuer": "Oracle University",
+      "kind": "Training",
+      "date": "Oct 2025",
+      "image": "/img/cert/credential-oracle-cloud.webp"
+    },
+    {
+      "title": "Oracle Fusion AI",
+      "issuer": "Oracle University",
+      "kind": "Training",
+      "image": "/img/cert/credential-oracle-fusion-ai.webp"
+    },
+    {
+      "title": "Python Essentials 1",
+      "issuer": "Cisco",
+      "kind": "Training",
+      "date": "Oct 2024",
+      "image": "/img/cert/credential-cisco-python.webp"
+    },
+    {
+      "title": "Python Essentials 2",
+      "issuer": "Cisco",
+      "kind": "Training",
+      "date": "Oct 2024"
+    },
+    {
+      "title": "Ethical Hacking Masterclass",
+      "kind": "Training",
+      "image": "/img/cert/credential-ethical-hacking.webp"
+    },
+    {
+      "title": "Python Training",
+      "kind": "Training",
+      "image": "/img/cert/credential-python-training.webp"
+    },
+    {
+      "title": "AI in Digital Marketing",
+      "kind": "Workshop",
+      "image": "/img/cert/credential-ai-digital-marketing.webp"
+    },
+    {
+      "title": "AI Tools Workshop",
+      "kind": "Workshop",
+      "image": "/img/cert/credential-ai-tools-workshop.webp"
+    },
+    {
+      "title": "Power BI Workshop",
+      "kind": "Workshop",
+      "image": "/img/cert/credential-power-bi.webp"
+    },
+    {
+      "title": "DUCAT Industrial Visit",
+      "issuer": "DUCAT",
+      "kind": "Visit",
+      "image": "/img/cert/credential-ducat-visit.webp"
+    }
   ]
 }
