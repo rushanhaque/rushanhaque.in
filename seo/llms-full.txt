@@ -80,7 +80,7 @@
 - [Erfolg Living](https://www.rushanhaque.in/work/erfolg-living): Website for a maker of handmade luxury metalwork: copper bathtubs, sinks, lighting and furniture. Live at https://erfolgliving.com
 - [Aurelio](https://www.rushanhaque.in/work/aurelio): Website for Aurelio, the metal and wood atelier of AF International: handcrafted furniture, lighting and decor. Live at https://aurelio.in
 - [Casa&Crop](https://www.rushanhaque.in/work/casa-and-crop): Website for a home-metalware manufacturer exporting from Moradabad to 34 countries. Live at https://casaandcrop.com
-- [Velora](https://www.rushanhaque.in/work/velora): Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built. Live at https://www.veloralivings.in
+- [Alsina International](https://www.rushanhaque.in/work/velora): Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built. Live at https://www.alsinainternational.com
 - [IBM Consultancy](https://www.rushanhaque.in/work/ibm-consultancy): Website for a New Delhi immigration and visa consultancy: passports, visas, study and work abroad. Live at https://www.ibmconsultancy.com
 
 ## Products
@@ -411,7 +411,7 @@ A good export website does three jobs: it proves you are a real manufacturer, it
 - Aurelio: The metal and wood atelier of AF International: furniture, lighting, urns and objets made by hand in Moradabad since 2008.
 - Casa and Crop: Manufacturers and exporters of home metalware in brass, copper and steel, shipping from Moradabad to 34 countries.
 - Erfolg Living: Handmade luxury metalwork: artisan copper bathtubs, sinks, lighting and furniture.
-- Velora International: A trade atelier hand-raising heirloom objects in brass, bronze, copper and silver since 2021. The site is being finished.
+- Alsina International: A trade atelier hand-raising heirloom objects in brass, bronze, copper and silver since 2021. The site is being finished.
 
 ### How an export site comes together
 1. Your range and your buyers: We go through the collections, the item codes and the markets you sell to.

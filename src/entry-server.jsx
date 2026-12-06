@@ -14,9 +14,10 @@ import About from './pages/About'
 import Contact from './pages/Contact'
 import Landing from './pages/Landing'
 import Admin from './pages/Admin'
+import Review from './pages/Review'
 import NotFound from './pages/NotFound'
 
-const PAGES = { home: Home, works: Works, case: Case, product: Product, about: About, contact: Contact, landing: Landing, admin: Admin, notfound: NotFound }
+const PAGES = { home: Home, works: Works, case: Case, product: Product, about: About, contact: Contact, landing: Landing, admin: Admin, review: Review, notfound: NotFound }
 const SEO = import.meta.glob('./data/seo/pages/*.json', { eager: true, import: 'default' })
 
 export function render(path) {
@@ -39,5 +40,5 @@ export function paths() {
 
 export const PAGE_FILES = {
   home: 'src/pages/Home.jsx', works: 'src/pages/Works.jsx', case: 'src/pages/Case.jsx', product: 'src/pages/Product.jsx',
-  about: 'src/pages/About.jsx', contact: 'src/pages/Contact.jsx', landing: 'src/pages/Landing.jsx', admin: 'src/pages/Admin.jsx', notfound: 'src/pages/NotFound.jsx',
+  about: 'src/pages/About.jsx', contact: 'src/pages/Contact.jsx', landing: 'src/pages/Landing.jsx', admin: 'src/pages/Admin.jsx', review: 'src/pages/Review.jsx', notfound: 'src/pages/NotFound.jsx',
 }

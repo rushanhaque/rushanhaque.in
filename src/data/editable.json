@@ -3,57 +3,62 @@
   "clients": [
     {
       "name": "Taif International",
-      "logo": "",
+      "logo": "/img/clients/taif-international.webp",
       "tone": "light"
     },
     {
       "name": "Erfolg Living",
-      "logo": "",
+      "logo": "/img/clients/erfolg-living.webp",
       "tone": "light"
     },
     {
       "name": "Casa&Crop",
-      "logo": "",
+      "logo": "/img/clients/casa-and-crop.webp",
       "tone": "light"
     },
     {
       "name": "Aurelio",
-      "logo": "",
+      "logo": "/img/clients/aurelio.webp",
       "tone": "light"
     },
     {
       "name": "AF International",
-      "logo": "",
-      "tone": "light"
-    },
-    {
-      "name": "Velora",
-      "logo": "",
-      "tone": "light"
-    },
-    {
-      "name": "IBM Consultancy",
-      "logo": "",
-      "tone": "light"
-    },
-    {
-      "name": "SIAAM Logistics",
-      "logo": "",
-      "tone": "light"
-    },
-    {
-      "name": "Nublin",
-      "logo": "",
+      "logo": "/img/clients/af-international.webp",
       "tone": "light"
     },
     {
       "name": "Barha",
-      "logo": "",
+      "logo": "/img/clients/barha.webp",
       "tone": "light"
     },
     {
-      "name": "Chaudharysons & Co.",
-      "logo": "",
+      "name": "IBM Consultancy",
+      "logo": "/img/clients/ibm-consultancy.webp",
+      "tone": "light"
+    },
+    {
+      "name": "Alsina International",
+      "logo": "/img/clients/alsina-international.webp",
+      "tone": "light"
+    },
+    {
+      "name": "HBS Fintech Services",
+      "logo": "/img/clients/hbs-fintech.webp",
+      "tone": "light"
+    },
+    {
+      "name": "Quattrefoil",
+      "logo": "/img/clients/quattrefoil.webp",
+      "tone": "light"
+    },
+    {
+      "name": "Oliver McInroy & Co.",
+      "logo": "/img/clients/oliver-mcinroy.webp",
+      "tone": "light"
+    },
+    {
+      "name": "OG Bakes",
+      "logo": "/img/clients/og-bakes.webp",
       "tone": "light"
     }
   ]

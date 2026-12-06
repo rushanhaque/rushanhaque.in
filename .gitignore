@@ -8,3 +8,4 @@ dist-ssr
 # written by scripts/seo-split.mjs before every dev and build
 src/data/seo/pages/
 src/data/seo/index.json
+.playwright-mcp/

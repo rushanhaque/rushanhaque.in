@@ -63,7 +63,7 @@ export default function Footer({ lead = true }) {
       <div className="foot__in wrap">
       <div className="foot__cols grid">
         <div className="foot__col foot__col--lead">
-          <p className="lede">{lead ? 'A project, a half-formed idea, or just hello. I reply to everything myself, usually within a day.' : 'I build websites and software, and I write. Based in Moradabad, working with clients anywhere.'}</p>
+          <p className="lede">{lead ? 'A project, a half-formed idea, or just hello. I reply to everything myself, usually within a day.' : 'I build websites and software, and I write. Based in Moradabad, working worldwide.'}</p>
         </div>
         <div className="foot__col">
           <p className="note">Pages</p>
@@ -80,7 +80,8 @@ export default function Footer({ lead = true }) {
           <p className="note">Direct</p>
           <ul>
             <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
-            <li><a href={site.phone.href}>{site.phone.label}</a></li>
+            <li><a href={site.phone.whatsapp} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li><a href={site.phone.href}>Call</a></li>
             <li><BookLink>Book a call</BookLink></li>
           </ul>
         </div>

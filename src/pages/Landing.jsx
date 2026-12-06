@@ -4,12 +4,12 @@ import { LEGAL, services, areas, industries, articles } from '../lib/pages'
 import { site } from '../config/site'
 import { works } from '../data/content'
 import { useReveals } from '../lib/reveal'
-import { small } from '../lib/img'
+import { small, blur } from '../lib/img'
 import { A } from '../lib/router'
 import Btn from '../components/Btn'
 import Split from '../components/Split'
 import NotFound from './NotFound'
-import { ArrowUpRight, Plus, WhatsappLogo } from '../components/glyphs'
+import { ArrowLeft, ArrowUpRight, Plus, WhatsappLogo } from '../components/glyphs'
 
 // The guides, service pages and area pages, with their words exactly as they are on the live site. These are for
 // reading, so the house steps back: a calm column of text, its heading held beside it as you read.
@@ -136,7 +136,7 @@ function RecentWork({ hi }) {
         {works.slice(0, 4).map((w) => (
           <li key={w.slug}>
             <a href={w.url} target="_blank" rel="noopener noreferrer" data-cursor="Visit site">
-              <span className="lp__shot"><img src={small(w.image)} alt={`${w.title} website`} width={w.w} height={w.h} loading="lazy" decoding="async" /></span>
+              <span className="lp__shot"><img src={small(w.image)} alt={`${w.title} website`} width={w.w} height={w.h} loading="lazy" decoding="async" style={blur(w.image)} /></span>
               <strong>{w.title}</strong>
               <span>{w.description}</span>
             </a>
@@ -245,6 +245,7 @@ function LandingPage({ slug, data }) {
         {body}
       </article>
       {!legal && <div className="wrap lp__explore"><h2 className="h3">Explore</h2><Directory current={slug} /></div>}
+      <div className="wrap lp__home"><Btn to="/" variant="solid" icon={ArrowLeft} className="lp__homebtn">{hi ? 'होम पेज पर जाएँ' : 'Go to home page'}</Btn></div>
     </div>
   )
 }

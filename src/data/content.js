@@ -47,11 +47,11 @@ export const works = [
     },
   },
   {
-    slug: 'velora', title: 'Velora', short: 'Velora', field: 'Atelier · Metalware', year: '2026', status: 'In progress',
-    url: 'https://www.veloralivings.in', image: '/img/work/work-velora.webp', plan: '/img/plan/work-velora.webp', w: 1600, h: 770,
+    slug: 'velora', title: 'Alsina International', short: 'Alsina', field: 'Atelier · Metalware', year: '2026', status: 'Live',
+    url: 'https://www.alsinainternational.com', image: '/img/work/work-velora.webp', plan: '/img/plan/work-velora.webp', w: 1600, h: 770,
     line: 'Brass, bronze and silver, raised by hand.',
-    description: 'Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built.',
-    tags: ['Web design', 'Development', 'In progress'],
+    description: 'Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver.',
+    tags: ['Web design', 'Development', 'Live site'],
   },
   {
     slug: 'ibm-consultancy', title: 'IBM Consultancy', short: 'IBM', field: 'Immigration · Visas', year: '2026', status: 'Live',
@@ -94,6 +94,23 @@ export const products = [
       { title: 'Write', text: 'A saved template or a blank page, with fields like [name] dropped in.' },
       { title: 'Add contacts', text: 'Import a list; every field maps onto the placeholders.' },
       { title: 'Send', text: 'All at once, or as a planned campaign.' },
+    ],
+  },
+  {
+    slug: 'inspection-software', title: 'Quality inspection software', short: 'Inspection', field: 'Web application', year: '2026', status: 'Live',
+    image: '/img/work/oliver-inspection.webp', plan: '/img/plan/oliver-inspection.webp', w: 1600, h: 783,
+    description: 'Quality inspections and audits done on a phone: fill in the checks, attach photos, sign, and a finished report comes out as a PDF.',
+    tags: ['Inspections', 'Audits', 'Photo evidence', 'PDF reports'],
+    does: [
+      'Inline, midline and final checks, with pass or fail and AQL levels.',
+      'Photos taken in the app, marked up to show the defect, and filed under each category.',
+      'A signed, branded PDF report in one tap, with every past inspection kept on file.',
+    ],
+    steps: [
+      { title: 'Set up the check', text: 'Product, SKU, buyer, PO number and inspection type, entered once.' },
+      { title: 'Go through the checklist', text: 'Tick each point, add a remark, and mark the result.' },
+      { title: 'Add the evidence', text: 'Capture photos, circle the defects, and sign off on the spot.' },
+      { title: 'Send the report', text: 'A finished PDF, with a history of every inspection to look back on.' },
     ],
   },
 ]
@@ -165,7 +182,7 @@ export const reviews = [
   { name: 'Kanishka', company: 'Nublin', location: 'Poland', date: 'Apr 2026', quote: 'Amazing person amazing work, Loved it' },
   { name: 'Sufiyan', company: 'Casa&Crop', location: 'India', date: 'Jan 2026', quote: 'quite creative, very impressive' },
   { name: 'Rafay Zahid', company: 'Barha', location: 'India', date: 'Feb 2026', quote: 'Really happy with my website. Good work' },
-  { name: 'Hammad', company: 'Velora International', location: 'India', date: 'Aug 2026', quote: 'Good work and amazing design' },
+  { name: 'Hammad', company: 'Alsina International', location: 'India', date: 'Aug 2026', quote: 'Good work and amazing design' },
   { name: 'Kanchan', company: '', location: 'Nepal', date: 'Apr 2026', quote: 'good tool really helps alot' },
   { name: 'MO. Ubaid', company: 'Sr. Merchandiser · Oliver McInroy & Co', location: 'India', date: 'Mar 2026', quote: 'Good work' },
 ]
