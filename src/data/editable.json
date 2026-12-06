@@ -151,10 +151,10 @@
       "status": "Live",
       "line": "Brass, bronze and silver, raised by hand.",
       "description": "Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver.",
-      "image": "/img/work/work-velora.webp",
+      "image": "/img/work/work-alsina.webp",
       "slug": "velora",
       "short": "Alsina",
-      "plan": "/img/plan/work-velora.webp",
+      "plan": "/img/plan/work-alsina.webp",
       "tags": [
         "Web design",
         "Development",
@@ -340,70 +340,7 @@
       ]
     }
   ],
-  "reviews": [
-    {
-      "quote": "Completely transformed erfolg’s online presence, great working with you",
-      "name": "Danish Faiz",
-      "company": "Erfolg Living",
-      "location": "India",
-      "date": "Nov 2025"
-    },
-    {
-      "quote": "Excellent overall experience. very thoughtful, collaborative and impressive. Thank you so much Rushan",
-      "name": "Laiba Masood",
-      "company": "SIAAM Logistics",
-      "location": "Saudi Arabia",
-      "date": "Dec 2025"
-    },
-    {
-      "quote": "I got website for my sister concern firm Aurelio. Loved the ideas, great design, keep going",
-      "name": "MO. Saud",
-      "company": "AF International",
-      "location": "India",
-      "date": "Apr 2026"
-    },
-    {
-      "quote": "Amazing person amazing work, Loved it",
-      "name": "Kanishka",
-      "company": "Nublin",
-      "location": "Poland",
-      "date": "Apr 2026"
-    },
-    {
-      "quote": "quite creative, very impressive",
-      "name": "Sufiyan",
-      "company": "Casa&Crop",
-      "location": "India",
-      "date": "Jan 2026"
-    },
-    {
-      "quote": "Really happy with my website. Good work",
-      "name": "Rafay Zahid",
-      "company": "Barha",
-      "location": "India",
-      "date": "Feb 2026"
-    },
-    {
-      "quote": "Good work and amazing design",
-      "name": "Hammad",
-      "company": "Alsina International",
-      "location": "India",
-      "date": "Aug 2026"
-    },
-    {
-      "quote": "good tool really helps alot",
-      "name": "Kanchan",
-      "location": "Nepal",
-      "date": "Apr 2026"
-    },
-    {
-      "quote": "Good work",
-      "name": "MO. Ubaid",
-      "company": "Sr. Merchandiser · Oliver McInroy & Co",
-      "location": "India",
-      "date": "Mar 2026"
-    }
-  ],
+  "reviews": [],
   "experiments": [
     {
       "title": "ShadowChat",

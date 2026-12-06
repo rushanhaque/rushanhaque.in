@@ -25,7 +25,7 @@ export function match(pathname) {
   if (p === '/work') return { key: 'works', path: p, name: 'Works' }
   if (p === '/about') return { key: 'about', path: p, name: 'About' }
   if (p === '/contact') return { key: 'contact', path: p, name: 'Contact' }
-  if (p === '/reviews') return { key: 'review', path: p, name: 'Review' }
+  if (p === '/client-review') return { key: 'review', path: p, name: 'Review' }
   if (p === '/admin') return { key: 'admin', path: p, name: 'Admin' }
   if ((m = p.match(/^\/work\/([^/]+)$/))) {
     const w = works.find((x) => x.slug === m[1])

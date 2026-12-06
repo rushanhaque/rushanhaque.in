@@ -7,7 +7,10 @@ let last = 0
 function loop(t) {
   const dt = last ? Math.min(t - last, 64) : 16.67
   last = t
-  for (const f of [...subs]) f(t, dt)
+  // layout reads first, then every write: a read that follows another subscriber's style write would force the
+  // browser to lay the page out again in the middle of the frame
+  for (const f of subs) if (f.read) f.read()
+  for (const f of subs) f(t, dt)
   if (subs.size) raf = requestAnimationFrame(loop)
   else { raf = 0; last = 0 }
 }
@@ -103,18 +106,32 @@ export function scrub(el, { start = 1, end = 0, smooth = 0.3, onUpdate }) {
     const b = r.bottom - h * end
     goal = clamp(-a / (b - a || 1))
   }
+  let fresh = false
+  let shown = NaN
   const step = (_, dt) => {
-    measure()
+    if (!fresh) measure() // added mid-frame, after the reads were taken
+    fresh = false
     if (cur < 0) cur = goal
     const d = goal - cur
     cur = Math.abs(d) < 0.0004 ? goal : cur + d * (smooth > 0 ? 1 - Math.exp(-k * dt) : 1)
-    onUpdate(cur)
-    if (!on && cur === goal) ticker.remove(step)
+    if (cur !== shown) { shown = cur; onUpdate(cur) }
+    // settled: stop asking for frames until the page scrolls or resizes again
+    if (cur === goal) ticker.remove(step)
   }
+  step.read = () => { measure(); fresh = true }
+  const wake = () => ticker.add(step)
   const io = new IntersectionObserver(([e]) => {
+    if (e.isIntersecting === on) return
     on = e.isIntersecting
-    if (on) ticker.add(step)
+    if (on) {
+      addEventListener('scroll', wake, { passive: true })
+      addEventListener('resize', wake, { passive: true })
+      wake()
+    } else {
+      removeEventListener('scroll', wake)
+      removeEventListener('resize', wake)
+    }
   }, { rootMargin: '25% 0px' })
   io.observe(el)
-  return () => { io.disconnect(); ticker.remove(step) }
+  return () => { io.disconnect(); removeEventListener('scroll', wake); removeEventListener('resize', wake); ticker.remove(step) }
 }

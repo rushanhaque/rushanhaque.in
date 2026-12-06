@@ -219,8 +219,18 @@ export default function Reviews({ no = '06' }) {
 
   return (
     <section className="ref wrap" ref={root} id="reviews" data-tone="ivory" data-chapter={no} data-name="Reviews">
-      <Head no={no} label="What clients say" title="Reviews" count={reviews.length} aside={aside} />
+      <Head no={no} label="What clients say" title="Reviews" count={reviews.length || undefined} aside={reviews.length ? aside : undefined} />
       <div className="ref__board" ref={board} role="group" aria-label="Client reviews" tabIndex={0}>
+        {!reviews.length && (
+          <figure className="ref__note" style={{ '--side': 'center', '--top': '0px', '--turn': '-1.6deg' }}>
+            <span className="ref__pin" aria-hidden="true" />
+            <blockquote>Reviews are yet to be updated here.</blockquote>
+            <figcaption>
+              <strong>Coming soon</strong>
+              <span className="small">Client words will be pinned up here.</span>
+            </figcaption>
+          </figure>
+        )}
         {reviews.map((r, i) => {
           const [side, top, turn] = SPOTS[i % SPOTS.length]
           const size = r.quote.length < 24 ? 'is-short' : r.quote.length > 60 ? 'is-long' : ''
@@ -238,7 +248,7 @@ export default function Reviews({ no = '06' }) {
         })}
       </div>
       <div className="ref__foot">
-        <p className="note">{fine ? 'Pick a note up and throw it.' : 'Swipe through the notes.'}</p>
+        <p className="note">{!reviews.length ? '' : fine ? 'Pick a note up and throw it.' : 'Swipe through the notes.'}</p>
         {moved && <button type="button" className="tlink" onClick={() => api.current?.tidy()}>Pin them back</button>}
       </div>
     </section>

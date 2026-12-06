@@ -93,6 +93,11 @@
       "permanent": true
     },
     {
+      "source": "/reviews",
+      "destination": "/#reviews",
+      "permanent": true
+    },
+    {
       "source": "/review",
       "destination": "/#reviews",
       "permanent": true
@@ -276,6 +281,15 @@
       ]
     },
     {
+      "source": "/video/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=86400"
+        }
+      ]
+    },
+    {
       "source": "/(llms.txt|llms-full.txt)",
       "headers": [
         {
@@ -306,19 +320,6 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=(), interest-cohort=()"
-        }
-      ]
-    },
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
         }
       ]
     }

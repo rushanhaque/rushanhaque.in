@@ -1911,7 +1911,7 @@
    "<meta name=\"geo.placename\" content=\"Moradabad\" />",
    "<meta name=\"geo.position\" content=\"28.8386;78.7733\" />",
    "<meta name=\"ICBM\" content=\"28.8386, 78.7733\" />",
-   "<title>Alsina International — Atelier · Metalware website | Rushan Haque</title>",
+   "<title>Velora — Atelier · Metalware website | Rushan Haque</title>",
    "<meta name=\"description\" content=\"Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built.\" />",
    "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
    "<link rel=\"canonical\" href=\"https://www.rushanhaque.in/work/velora\" />",
@@ -1919,18 +1919,18 @@
    "<meta property=\"og:site_name\" content=\"Rushan Haque\" />",
    "<meta property=\"og:locale\" content=\"en_IN\" />",
    "<meta property=\"og:url\" content=\"https://www.rushanhaque.in/work/velora\" />",
-   "<meta property=\"og:title\" content=\"Alsina International — Atelier · Metalware website | Rushan Haque\" />",
+   "<meta property=\"og:title\" content=\"Velora — Atelier · Metalware website | Rushan Haque\" />",
    "<meta property=\"og:description\" content=\"Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built.\" />",
    "<meta property=\"og:image\" content=\"https://www.rushanhaque.in/og.png\" />",
    "<meta property=\"og:image:width\" content=\"1200\" />",
    "<meta property=\"og:image:height\" content=\"630\" />",
    "<meta property=\"og:image:alt\" content=\"Rushan Haque — website developer, designer and writer\" />",
    "<meta name=\"twitter:card\" content=\"summary_large_image\" />",
-   "<meta name=\"twitter:title\" content=\"Alsina International — Atelier · Metalware website | Rushan Haque\" />",
+   "<meta name=\"twitter:title\" content=\"Velora — Atelier · Metalware website | Rushan Haque\" />",
    "<meta name=\"twitter:description\" content=\"Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built.\" />",
    "<meta name=\"twitter:image\" content=\"https://www.rushanhaque.in/og.png\" />",
-   "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.rushanhaque.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Works\",\"item\":\"https://www.rushanhaque.in/work\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Alsina International\",\"item\":\"https://www.rushanhaque.in/work/velora\"}]}</script>",
-   "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"name\":\"Alsina International\",\"description\":\"Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built.\",\"url\":\"https://www.rushanhaque.in/work/velora\",\"image\":\"https://www.rushanhaque.in/img/work/work-velora.webp\",\"creator\":{\"@id\":\"https://www.rushanhaque.in/#person\"},\"dateCreated\":\"2026\",\"sameAs\":\"https://www.alsinainternational.com\"}</script>",
+   "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.rushanhaque.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Works\",\"item\":\"https://www.rushanhaque.in/work\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Velora\",\"item\":\"https://www.rushanhaque.in/work/velora\"}]}</script>",
+   "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"CreativeWork\",\"name\":\"Velora\",\"description\":\"Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver. Still being built.\",\"url\":\"https://www.rushanhaque.in/work/velora\",\"image\":\"https://www.rushanhaque.in/img/work/work-velora.webp\",\"creator\":{\"@id\":\"https://www.rushanhaque.in/#person\"},\"dateCreated\":\"2026\",\"sameAs\":\"https://www.veloralivings.in\"}</script>",
    "<link rel=\"alternate\" type=\"text/plain\" href=\"/llms.txt\" title=\"Summary for AI assistants\" />"
   ]
  },
@@ -1962,7 +1962,7 @@
    "<meta name=\"twitter:description\" content=\"Selected works by Rushan Haque: websites for Taif International, Erfolg Living, Aurelio, Casa&amp;Crop and more, plus inventory software and Mailwright.\" />",
    "<meta name=\"twitter:image\" content=\"https://www.rushanhaque.in/og.png\" />",
    "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.rushanhaque.in/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Works\",\"item\":\"https://www.rushanhaque.in/work\"}]}</script>",
-   "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Selected works\",\"url\":\"https://www.rushanhaque.in/work\",\"about\":{\"@id\":\"https://www.rushanhaque.in/#business\"},\"hasPart\":[{\"@type\":\"CreativeWork\",\"name\":\"Taif International\",\"url\":\"https://www.rushanhaque.in/work/taif\"},{\"@type\":\"CreativeWork\",\"name\":\"Erfolg Living\",\"url\":\"https://www.rushanhaque.in/work/erfolg-living\"},{\"@type\":\"CreativeWork\",\"name\":\"Aurelio\",\"url\":\"https://www.rushanhaque.in/work/aurelio\"},{\"@type\":\"CreativeWork\",\"name\":\"Casa&Crop\",\"url\":\"https://www.rushanhaque.in/work/casa-and-crop\"},{\"@type\":\"CreativeWork\",\"name\":\"Alsina International\",\"url\":\"https://www.rushanhaque.in/work/velora\"},{\"@type\":\"CreativeWork\",\"name\":\"IBM Consultancy\",\"url\":\"https://www.rushanhaque.in/work/ibm-consultancy\"},{\"@type\":\"SoftwareApplication\",\"name\":\"Inventory management software\",\"url\":\"https://www.rushanhaque.in/products/inventory-software\"},{\"@type\":\"SoftwareApplication\",\"name\":\"Mailwright\",\"url\":\"https://www.rushanhaque.in/products/mailwright\"}]}</script>",
+   "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Selected works\",\"url\":\"https://www.rushanhaque.in/work\",\"about\":{\"@id\":\"https://www.rushanhaque.in/#business\"},\"hasPart\":[{\"@type\":\"CreativeWork\",\"name\":\"Taif International\",\"url\":\"https://www.rushanhaque.in/work/taif\"},{\"@type\":\"CreativeWork\",\"name\":\"Erfolg Living\",\"url\":\"https://www.rushanhaque.in/work/erfolg-living\"},{\"@type\":\"CreativeWork\",\"name\":\"Aurelio\",\"url\":\"https://www.rushanhaque.in/work/aurelio\"},{\"@type\":\"CreativeWork\",\"name\":\"Casa&Crop\",\"url\":\"https://www.rushanhaque.in/work/casa-and-crop\"},{\"@type\":\"CreativeWork\",\"name\":\"Velora\",\"url\":\"https://www.rushanhaque.in/work/velora\"},{\"@type\":\"CreativeWork\",\"name\":\"IBM Consultancy\",\"url\":\"https://www.rushanhaque.in/work/ibm-consultancy\"},{\"@type\":\"SoftwareApplication\",\"name\":\"Inventory management software\",\"url\":\"https://www.rushanhaque.in/products/inventory-software\"},{\"@type\":\"SoftwareApplication\",\"name\":\"Mailwright\",\"url\":\"https://www.rushanhaque.in/products/mailwright\"}]}</script>",
    "<link rel=\"alternate\" type=\"text/plain\" href=\"/llms.txt\" title=\"Summary for AI assistants\" />"
   ]
  }

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { send, isEmail } from '../lib/forms'
+import { send } from '../lib/forms'
 import Btn from '../components/Btn'
 import { CheckCircle } from '../components/glyphs'
 
@@ -10,7 +10,7 @@ const WORDS = ['', 'Poor', 'Fair', 'Good', 'Very good', 'Excellent']
 export default function Review() {
   const [rating, setRating] = useState(0)
   const [hover, setHover] = useState(0)
-  const [f, setF] = useState({ name: '', company: '', email: '', project: '', review: '' })
+  const [f, setF] = useState({ company: '', review: '' })
   const [trap, setTrap] = useState('')
   const [busy, setBusy] = useState(false)
   const [done, setDone] = useState(false)
@@ -22,14 +22,12 @@ export default function Review() {
     setError('')
     if (!rating) return setError('Please choose a rating.')
     if (f.review.trim().length < 10) return setError('Please write a few words about your experience.')
-    if (!f.name.trim()) return setError('Please add your name.')
-    if (f.email.trim() && !isEmail(f.email.trim())) return setError('That email address does not look right.')
+    if (!f.company.trim()) return setError('Please add your company name.')
     setBusy(true)
     try {
       await send({
-        _subject: `New review (${rating}/5) from ${f.name.trim()}`,
-        ...(f.email.trim() ? { _replyto: f.email.trim(), email: f.email.trim() } : {}),
-        _gotcha: trap, form: 'review', rating: `${rating} / 5`, name: f.name.trim(), company: f.company.trim() || '-', project: f.project.trim() || '-', review: f.review.trim(),
+        _subject: `New review (${rating}/5) from ${f.company.trim()}`,
+        _gotcha: trap, form: 'review', rating: `${rating} / 5`, company: f.company.trim(), review: f.review.trim(),
       })
       setDone(true)
     } catch (err) {
@@ -70,14 +68,7 @@ export default function Review() {
               <label className="field"><span>Your review</span>
                 <textarea value={f.review} onChange={set('review')} rows={5} maxLength={2000} required />
               </label>
-              <div className="form__row">
-                <label className="field"><span>Your name</span><input value={f.name} onChange={set('name')} autoComplete="name" maxLength={80} required /></label>
-                <label className="field"><span>Company <small>Optional</small></span><input value={f.company} onChange={set('company')} autoComplete="organization" maxLength={80} /></label>
-              </div>
-              <div className="form__row">
-                <label className="field"><span>Project <small>Optional</small></span><input value={f.project} onChange={set('project')} maxLength={80} /></label>
-                <label className="field"><span>Email <small>Optional, never shown</small></span><input value={f.email} onChange={set('email')} type="email" autoComplete="email" maxLength={120} /></label>
-              </div>
+              <label className="field"><span>Company name</span><input value={f.company} onChange={set('company')} autoComplete="organization" maxLength={80} required /></label>
               <input className="trap" tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} aria-hidden="true" />
               {error && <p className="form__err" role="alert">{error}</p>}
               <Btn type="submit" variant="solid" disabled={busy}>{busy ? 'Sending' : 'Send review'}</Btn>

@@ -54,7 +54,9 @@ function page(p, { robots } = {}) {
   const r = render(p === '/404' ? '/this-page-does-not-exist' : p)
   const file = p === '/404' ? '404.html' : fileFor(p)
   const kept = heads[file]
-  const tags = kept ? kept.tags : addedHeads.get(file) || fallbackHead(p, 'Rushan Haque', 'Rushan Haque designs and builds websites and software for businesses in India and abroad.', robots)
+  // a route that is neither in the live snapshot nor an added search page stays out of the index
+  if (!kept && !addedHeads.has(file) && !robots) robots = 'noindex, follow'
+  const tags = kept ? kept.tags : addedHeads.get(file) || fallbackHead(p, p === '/client-review' ? 'Review | Rushan Haque' : 'Rushan Haque', 'Rushan Haque designs and builds websites and software for businesses in India and abroad.', robots)
   if (verify.google && !tags.some((t) => t.includes('google-site-verification'))) tags.push(`<meta name="google-site-verification" content="${esc(verify.google)}" />`)
   if (verify.bing && !tags.some((t) => t.includes('msvalidate.01'))) tags.push(`<meta name="msvalidate.01" content="${esc(verify.bing)}" />`)
   const pre = preload([PAGE_FILES[r.key], ...(r.key === 'landing' && p !== '/privacy' && p !== '/accessibility' ? [`src/data/seo/pages/${p.slice(1)}.json`] : [])])
@@ -73,7 +75,7 @@ let matched = 0
 for (const p of list) matched += page(p)
 page('/404', { robots: 'noindex, follow' })
 page('/admin', { robots: 'noindex, nofollow' })
-page('/reviews', { robots: 'noindex, nofollow' })
+page('/client-review', { robots: 'noindex, nofollow' })
 
 // the live site's sitemap, robots.txt and llms files, unchanged
 for (const f of ['sitemap.xml', 'robots.txt', 'llms.txt', 'llms-full.txt']) fs.copyFileSync(path.join(root, 'seo', f), path.join(dist, f))

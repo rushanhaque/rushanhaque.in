@@ -18,7 +18,6 @@
 .draft__plates { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); }
 .draft__plate { position: relative; display: grid; gap: 18px; align-content: start; padding: clamp(14px, 1.4vw, 22px); border-radius: 24px; background: var(--paper-2); box-shadow: 0 0 0 1px var(--line); }
 .draft__pic { display: block; border-radius: 14px; overflow: hidden; }
-.draft__pic .lens { aspect-ratio: 1600 / 820 !important; }
 .draft__img { display: block; width: 100%; aspect-ratio: 1600 / 820; object-fit: cover; object-position: top; }
 .draft__info { display: grid; gap: 10px; justify-items: start; padding: 4px clamp(4px, 0.8vw, 12px) 6px; }
 .draft__sheet { display: flex; align-items: center; gap: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
@@ -28,15 +27,6 @@
 .draft__field { color: var(--ink-3); }
 .draft__field::before { content: ' · '; }
 .draft__no { position: absolute; right: clamp(16px, 1.6vw, 26px); bottom: clamp(10px, 1.2vw, 20px); font-size: clamp(70px, 8vw, 130px); color: rgb(var(--ink-rgb) / 0.07); pointer-events: none; }
-.lens { contain: strict; position: relative; overflow: hidden; background: var(--paper); box-shadow: 0 0 0 1px var(--line); }
-.lens img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; }
-.lens__plan { filter: var(--drawn); clip-path: inset(0 calc(100% - var(--lx, 0%)) 0 0); }
-.lens__line { position: absolute; top: 0; bottom: 0; left: var(--lx, 0%); width: 1px; margin-left: -0.5px; background: var(--accent); opacity: 0; transition: opacity 0.35s var(--ease); pointer-events: none; }
-.lens__line::before { content: ''; position: absolute; left: -4px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; background: var(--accent); rotate: 45deg; }
-.lens__tag { position: absolute; top: 14px; padding: 4px 9px; border-radius: 99px; background: rgb(var(--paper-rgb) / 0.88); color: var(--ink); opacity: 0; transition: opacity 0.35s var(--ease); pointer-events: none; }
-.lens__tag--l { left: 14px; }
-.lens__tag--r { right: 14px; }
-.lens.is-on .lens__line, .lens.is-on .lens__tag { opacity: 1; }
 @media (max-width: 899px) {
   .draft__plates { display: flex; gap: 14px; margin-inline: calc(-1 * var(--m)); padding-inline: var(--m); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--m); scrollbar-width: none; overscroll-behavior-x: contain; }
   .draft__plates::-webkit-scrollbar { display: none; }

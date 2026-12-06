@@ -48,7 +48,7 @@ export const works = [
   },
   {
     slug: 'velora', title: 'Alsina International', short: 'Alsina', field: 'Atelier · Metalware', year: '2026', status: 'Live',
-    url: 'https://www.alsinainternational.com', image: '/img/work/work-velora.webp', plan: '/img/plan/work-velora.webp', w: 1600, h: 770,
+    url: 'https://www.alsinainternational.com', image: '/img/work/work-alsina.webp', plan: '/img/plan/work-alsina.webp', w: 1600, h: 770,
     line: 'Brass, bronze and silver, raised by hand.',
     description: 'Website for a Moradabad atelier that hand-raises objects in brass, bronze, copper and silver.',
     tags: ['Web design', 'Development', 'Live site'],
@@ -162,7 +162,6 @@ export const process = [
 export const stats = [
   { value: '40', suffix: '+', label: 'Projects worked on, and counting' },
   { value: '17', suffix: '+', label: 'Certificates, trainings & simulations' },
-  { value: '5.0', suffix: '', label: 'Average rating across nine client reviews' },
   { value: '3', suffix: '', label: 'Languages spoken - English, Hindi, French' },
 ]
 
@@ -175,17 +174,7 @@ export const writings = [
   { slug: 'the-psychology-framework', title: 'The Psychology Framework', sub: 'The architecture of how we think', kind: 'Book in progress', year: '2026', status: 'Forthcoming', url: '', source: 'In progress', color: '#D9CFBD', ink: '#3B302B', text: 'An upcoming book on the architecture of how we think. Details soon.' },
 ]
 
-export const reviews = [
-  { name: 'Danish Faiz', company: 'Erfolg Living', location: 'India', date: 'Nov 2025', quote: 'Completely transformed erfolg’s online presence, great working with you' },
-  { name: 'Laiba Masood', company: 'SIAAM Logistics', location: 'Saudi Arabia', date: 'Dec 2025', quote: 'Excellent overall experience. very thoughtful, collaborative and impressive. Thank you so much Rushan' },
-  { name: 'MO. Saud', company: 'AF International', location: 'India', date: 'Apr 2026', quote: 'I got website for my sister concern firm Aurelio. Loved the ideas, great design, keep going' },
-  { name: 'Kanishka', company: 'Nublin', location: 'Poland', date: 'Apr 2026', quote: 'Amazing person amazing work, Loved it' },
-  { name: 'Sufiyan', company: 'Casa&Crop', location: 'India', date: 'Jan 2026', quote: 'quite creative, very impressive' },
-  { name: 'Rafay Zahid', company: 'Barha', location: 'India', date: 'Feb 2026', quote: 'Really happy with my website. Good work' },
-  { name: 'Hammad', company: 'Alsina International', location: 'India', date: 'Aug 2026', quote: 'Good work and amazing design' },
-  { name: 'Kanchan', company: '', location: 'Nepal', date: 'Apr 2026', quote: 'good tool really helps alot' },
-  { name: 'MO. Ubaid', company: 'Sr. Merchandiser · Oliver McInroy & Co', location: 'India', date: 'Mar 2026', quote: 'Good work' },
-]
+export const reviews = []
 
 // Where I serve - the camera travels from home, across India, out to the world.
 // Cities and copy carried over from the previous site's map.
@@ -194,7 +183,7 @@ export const serve = {
   steps: [
     { key: 'Moradabad', label: 'Home base', title: 'It starts in Moradabad.', text: 'Where I work from, in western Uttar Pradesh, with Rampur, Amroha, Sambhal and Bareilly all close by.', box: [77.75, 28.1, 79.75, 29.6] },
     { key: 'India', label: 'India', title: 'Then across India.', text: 'From Delhi NCR and Lucknow to Mumbai, Bengaluru, Hyderabad and Kolkata: 32 cities, served over calls and WhatsApp.', box: [67.5, 7.5, 97.5, 36.5] },
-    { key: 'Worldwide', label: 'Worldwide', title: 'And anywhere online.', text: 'Clients in Saudi Arabia, Poland and Nepal already, and open to businesses from Dubai and London to New York, Singapore and Sydney.', box: [-122, -38, 154, 60] },
+    { key: 'Worldwide', label: 'Worldwide', title: 'And anywhere online.', text: 'Clients across India and worldwide already, and open to businesses from Dubai and London to New York, Singapore and Sydney.', box: [-122, -38, 154, 60] },
   ],
   places: [
     { name: 'Rampur', lat: 28.8, lon: 79.03, stage: 0, label: 'r' },
@@ -288,7 +277,7 @@ export const insights = [
 ]
 
 export const faq = [
-  { q: 'Do you work with clients outside India?', a: 'Yes. Clients so far are in India, Saudi Arabia, Poland and Nepal, and most of the export businesses I build for sell to buyers in dozens of countries. Everything runs smoothly over calls, WhatsApp and email.' },
+  { q: 'Do you work with clients outside India?', a: 'Yes. Clients so far are in India and worldwide, and most of the export businesses I build for sell to buyers in dozens of countries. Everything runs smoothly over calls, WhatsApp and email.' },
   { q: 'What does a project include?', a: 'The whole lifecycle: discovery, design, development, hosting and handover. You get a site that is fast on phones, set up for search, and simple for your team to update.' },
   { q: 'Can you redesign the website I already have?', a: 'Yes. We start from what works on your current site, keep what you have earned in search, and rebuild the rest around your products and buyers.' },
   { q: 'What happens after launch?', a: 'I stay in touch long after the site goes live - updates, improvements, new pages, and a person to call when something needs doing.' },
@@ -305,10 +294,10 @@ export const chapters = [
   { id: 'work', title: 'Recent works', kind: 'Client sites', abstract: 'Six client websites, live today, for export houses, interiors brands and a visa consultancy.' },
   { id: 'drafting', title: 'Currently building', kind: 'On the drawing board', abstract: 'Sites in progress right now, each a preview you can open today.' },
   { id: 'products', title: 'Products', kind: 'Software', abstract: 'Inventory software and Mailwright: tools teams open every morning, built for jobs once done by hand.' },
-  { id: 'clientele', title: 'Clientele', kind: 'Brands I work with', abstract: 'Brands in India, Saudi Arabia, Poland and Nepal, most of them export houses.' },
-  { id: 'serve', title: 'Where I serve', kind: 'Moradabad · India · World', abstract: 'From home in Moradabad to 32 cities across India, and clients in four countries.' },
+  { id: 'clientele', title: 'Clientele', kind: 'Brands I work with', abstract: 'Brands across India and worldwide, most of them export houses.' },
+  { id: 'serve', title: 'Where I serve', kind: 'Moradabad · India · World', abstract: 'From home in Moradabad to 32 cities across India, and clients across India and worldwide.' },
   { id: 'services', title: 'Other services', kind: 'What else I do', abstract: 'Ten services, from stores, ERPs and apps to search, campaigns and video.' },
-  { id: 'reviews', title: 'Reviews', kind: 'Client words', abstract: 'Nine client reviews, every one of them five stars.' },
+  { id: 'reviews', title: 'Reviews', kind: 'Client words', abstract: 'Client reviews will be added here soon.' },
   { id: 'writing', title: 'Writing', kind: 'Papers and books', abstract: 'Research on what AI does to the way we think, a book contribution and Urdu poetry.' },
   { id: 'about', title: 'About', kind: 'Who I am', abstract: 'A developer and writer from Moradabad, working with businesses in India and abroad.' },
 ]

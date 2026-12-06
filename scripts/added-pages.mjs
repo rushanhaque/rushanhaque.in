@@ -11,7 +11,9 @@ const AREA = [
   { '@type': 'Country', name: 'Saudi Arabia' },
   { '@type': 'Country', name: 'Poland' },
   { '@type': 'Country', name: 'Nepal' },
-  { '@type': 'Place', name: 'Worldwide' },
+  { '@type': 'Country', name: 'Saudi Arabia' },
+  { '@type': 'Country', name: 'Poland' },
+  { '@type': 'Country', name: 'Nepal' },
 ]
 
 export function loadAdded(root) {
